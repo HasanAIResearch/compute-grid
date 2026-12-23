@@ -1,6 +1,6 @@
 {
   "task": "compute_grid_project_refresh",
-  "generated_at": "2026-12-22T12:56:21+00:00",
+  "generated_at": "2026-12-23T12:37:47+00:00",
   "page": "/home/runner/work/compute-grid/compute-grid/index.html",
   "labels": [
     "ABB Ltd ABBN.SW",
@@ -280,12 +280,12 @@
       "label": "ABB Ltd ABBN.SW",
       "symbol": "ABBN.SW",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 68.66,
-      "ytd_pct": 13.8,
-      "return_5d_pct": 1.7,
-      "return_20d_pct": 4.9,
-      "return_60d_pct": -15.0
+      "latest_date": "2026-12-23",
+      "latest_close": 70.0,
+      "ytd_pct": 16.0,
+      "return_5d_pct": 5.2,
+      "return_20d_pct": 10.5,
+      "return_60d_pct": -11.9
     },
     {
       "label": "AMAT",
@@ -368,12 +368,12 @@
       "label": "AT&S ATS.VI",
       "symbol": "ATS.VI",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 101.8,
-      "ytd_pct": 210.4,
-      "return_5d_pct": 0.8,
-      "return_20d_pct": 5.4,
-      "return_60d_pct": -48.6
+      "latest_date": "2026-12-23",
+      "latest_close": 100.4,
+      "ytd_pct": 206.1,
+      "return_5d_pct": -3.5,
+      "return_20d_pct": 12.6,
+      "return_60d_pct": -53.5
     },
     {
       "label": "AVGO",
@@ -390,23 +390,23 @@
       "label": "Ajinomoto 2802.T",
       "symbol": "2802.T",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 4287.0,
-      "ytd_pct": 30.3,
-      "return_5d_pct": 2.5,
-      "return_20d_pct": 5.9,
-      "return_60d_pct": -13.8
+      "latest_date": "2026-12-23",
+      "latest_close": 4260.0,
+      "ytd_pct": 29.5,
+      "return_5d_pct": 2.8,
+      "return_20d_pct": 5.1,
+      "return_60d_pct": -15.2
     },
     {
       "label": "Alfa Laval ALFA.ST",
       "symbol": "ALFA.ST",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 537.0,
-      "ytd_pct": 16.6,
-      "return_5d_pct": 1.8,
-      "return_20d_pct": 1.8,
-      "return_60d_pct": -4.8
+      "latest_date": "2026-12-23",
+      "latest_close": 547.6,
+      "ytd_pct": 18.9,
+      "return_5d_pct": 5.4,
+      "return_20d_pct": 5.2,
+      "return_60d_pct": -2.1
     },
     {
       "label": "Amkor AMKR",
@@ -434,12 +434,12 @@
       "label": "BE Semiconductor BESI.AS",
       "symbol": "BESI.AS",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 137.35,
-      "ytd_pct": -7.3,
-      "return_5d_pct": 2.8,
-      "return_20d_pct": -3.4,
-      "return_60d_pct": -28.6
+      "latest_date": "2026-12-23",
+      "latest_close": 137.7,
+      "ytd_pct": -7.1,
+      "return_5d_pct": 1.6,
+      "return_20d_pct": 2.5,
+      "return_60d_pct": -28.2
     },
     {
       "label": "Bel Fuse BELFB",
@@ -560,12 +560,12 @@
       "label": "Delta Electronics 2308.TW",
       "symbol": "2308.TW",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 1060.0,
-      "ytd_pct": 7.1,
-      "return_5d_pct": 15.3,
-      "return_20d_pct": -2.3,
-      "return_60d_pct": -44.2
+      "latest_date": "2026-12-23",
+      "latest_close": 990.0,
+      "ytd_pct": 0.0,
+      "return_5d_pct": 2.0,
+      "return_20d_pct": -6.2,
+      "return_60d_pct": -48.2
     },
     {
       "label": "EME",
@@ -615,12 +615,12 @@
       "label": "Eoptolink 300502.SZ",
       "symbol": "300502.SZ",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 173.88,
-      "ytd_pct": -42.9,
-      "return_5d_pct": -8.0,
-      "return_20d_pct": -3.4,
-      "return_60d_pct": -61.9
+      "latest_date": "2026-12-23",
+      "latest_close": 163.45,
+      "ytd_pct": -46.3,
+      "return_5d_pct": -17.9,
+      "return_20d_pct": -9.8,
+      "return_60d_pct": -64.1
     },
     {
       "label": "FIX",
@@ -670,23 +670,23 @@
       "label": "Fuji Electric 6504.T",
       "symbol": "6504.T",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 12535.0,
-      "ytd_pct": 5.5,
-      "return_5d_pct": 8.7,
-      "return_20d_pct": 18.4,
-      "return_60d_pct": -5.5
+      "latest_date": "2026-12-23",
+      "latest_close": 12420.0,
+      "ytd_pct": 4.6,
+      "return_5d_pct": 7.2,
+      "return_20d_pct": 25.1,
+      "return_60d_pct": -8.0
     },
     {
       "label": "Furukawa Electric 5801.T",
       "symbol": "5801.T",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 2083.5,
-      "ytd_pct": 99.6,
-      "return_5d_pct": 5.5,
-      "return_20d_pct": 15.3,
-      "return_60d_pct": -45.1
+      "latest_date": "2026-12-23",
+      "latest_close": 2025.0,
+      "ytd_pct": 94.0,
+      "return_5d_pct": 2.5,
+      "return_20d_pct": 29.5,
+      "return_60d_pct": -46.9
     },
     {
       "label": "GEV",
@@ -725,56 +725,56 @@
       "label": "HD Hyundai Electric 267260.KS",
       "symbol": "267260.KS",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 554000.0,
-      "ytd_pct": -31.6,
-      "return_5d_pct": 9.3,
-      "return_20d_pct": 38.5,
-      "return_60d_pct": -21.5
+      "latest_date": "2026-12-23",
+      "latest_close": 550000.0,
+      "ytd_pct": -32.1,
+      "return_5d_pct": 4.0,
+      "return_20d_pct": 43.6,
+      "return_60d_pct": -20.3
     },
     {
       "label": "HUBB",
       "symbol": "HUBB",
       "status": "ok",
-      "latest_date": "2026-12-21",
-      "latest_close": 440.11,
-      "ytd_pct": -3.8,
-      "return_5d_pct": 3.9,
-      "return_20d_pct": 9.4,
-      "return_60d_pct": -5.3
+      "latest_date": "2026-12-22",
+      "latest_close": 432.31,
+      "ytd_pct": -5.5,
+      "return_5d_pct": 4.9,
+      "return_20d_pct": -0.2,
+      "return_60d_pct": -6.8
     },
     {
       "label": "Hanmi Semi 042700.KS",
       "symbol": "042700.KS",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 168100.0,
-      "ytd_pct": 16.7,
-      "return_5d_pct": 3.2,
-      "return_20d_pct": 2.8,
-      "return_60d_pct": -31.0
+      "latest_date": "2026-12-23",
+      "latest_close": 168200.0,
+      "ytd_pct": 16.8,
+      "return_5d_pct": -1.8,
+      "return_20d_pct": 14.2,
+      "return_60d_pct": -28.3
     },
     {
       "label": "Hitachi 6501.T",
       "symbol": "6501.T",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 5896.0,
-      "ytd_pct": 17.7,
-      "return_5d_pct": 8.8,
-      "return_20d_pct": 18.5,
-      "return_60d_pct": 7.9
+      "latest_date": "2026-12-23",
+      "latest_close": 5789.0,
+      "ytd_pct": 15.6,
+      "return_5d_pct": 7.3,
+      "return_20d_pct": 16.7,
+      "return_60d_pct": 5.2
     },
     {
       "label": "Hyosung Heavy 298040.KS",
       "symbol": "298040.KS",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 2207000.0,
-      "ytd_pct": 19.6,
-      "return_5d_pct": 6.2,
-      "return_20d_pct": 25.2,
-      "return_60d_pct": -23.8
+      "latest_date": "2026-12-23",
+      "latest_close": 2210000.0,
+      "ytd_pct": 19.8,
+      "return_5d_pct": 3.9,
+      "return_20d_pct": 37.4,
+      "return_60d_pct": -20.5
     },
     {
       "label": "INTC",
@@ -791,23 +791,23 @@
       "label": "Ibiden 4062.T",
       "symbol": "4062.T",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 5636.0,
-      "ytd_pct": 57.9,
-      "return_5d_pct": 0.8,
-      "return_20d_pct": 4.9,
-      "return_60d_pct": -49.6
+      "latest_date": "2026-12-23",
+      "latest_close": 5533.0,
+      "ytd_pct": 55.0,
+      "return_5d_pct": 2.8,
+      "return_20d_pct": 22.6,
+      "return_60d_pct": -52.6
     },
     {
       "label": "Infineon IFX.DE",
       "symbol": "IFX.DE",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 48.63,
-      "ytd_pct": 28.1,
+      "latest_date": "2026-12-23",
+      "latest_close": 49.23,
+      "ytd_pct": 29.6,
       "return_5d_pct": 8.9,
-      "return_20d_pct": 11.2,
-      "return_60d_pct": -18.0
+      "return_20d_pct": 20.4,
+      "return_60d_pct": -17.3
     },
     {
       "label": "J",
@@ -846,23 +846,23 @@
       "label": "Kurita Water 6370.T",
       "symbol": "6370.T",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 5891.0,
-      "ytd_pct": -8.6,
-      "return_5d_pct": 2.7,
-      "return_20d_pct": 8.2,
-      "return_60d_pct": -22.6
+      "latest_date": "2026-12-23",
+      "latest_close": 5871.0,
+      "ytd_pct": -8.9,
+      "return_5d_pct": 1.5,
+      "return_20d_pct": 12.0,
+      "return_60d_pct": -23.3
     },
     {
       "label": "Kyocera 6971.T",
       "symbol": "6971.T",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 2961.5,
-      "ytd_pct": 35.2,
-      "return_5d_pct": 2.6,
-      "return_20d_pct": 5.2,
-      "return_60d_pct": -18.2
+      "latest_date": "2026-12-23",
+      "latest_close": 2925.5,
+      "ytd_pct": 33.6,
+      "return_5d_pct": 1.9,
+      "return_20d_pct": 6.1,
+      "return_60d_pct": -21.7
     },
     {
       "label": "LITE",
@@ -901,12 +901,12 @@
       "label": "Lynas LYC.AX",
       "symbol": "LYC.AX",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 15.44,
-      "ytd_pct": 26.4,
-      "return_5d_pct": 3.3,
-      "return_20d_pct": 18.7,
-      "return_60d_pct": 13.2
+      "latest_date": "2026-12-23",
+      "latest_close": 16.32,
+      "ytd_pct": 33.6,
+      "return_5d_pct": 8.2,
+      "return_20d_pct": 27.5,
+      "return_60d_pct": 18.0
     },
     {
       "label": "META",
@@ -1000,45 +1000,45 @@
       "label": "Mitsubishi Electric 6503.T",
       "symbol": "6503.T",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 5303.0,
-      "ytd_pct": 12.0,
-      "return_5d_pct": 9.2,
-      "return_20d_pct": 14.7,
-      "return_60d_pct": 1.1
+      "latest_date": "2026-12-23",
+      "latest_close": 5276.0,
+      "ytd_pct": 11.4,
+      "return_5d_pct": 8.7,
+      "return_20d_pct": 17.9,
+      "return_60d_pct": 1.3
     },
     {
       "label": "Mitsubishi Heavy 7011.T",
       "symbol": "7011.T",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 3464.0,
-      "ytd_pct": -16.2,
-      "return_5d_pct": 14.3,
-      "return_20d_pct": 23.1,
-      "return_60d_pct": -11.5
+      "latest_date": "2026-12-23",
+      "latest_close": 3493.0,
+      "ytd_pct": -15.5,
+      "return_5d_pct": 14.5,
+      "return_20d_pct": 32.9,
+      "return_60d_pct": -10.0
     },
     {
       "label": "Munters MTRS.ST",
       "symbol": "MTRS.ST",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 134.3,
-      "ytd_pct": -29.9,
-      "return_5d_pct": 3.3,
-      "return_20d_pct": 4.5,
-      "return_60d_pct": 2.4
+      "latest_date": "2026-12-23",
+      "latest_close": 138.25,
+      "ytd_pct": -27.8,
+      "return_5d_pct": 7.6,
+      "return_20d_pct": 9.5,
+      "return_60d_pct": 4.1
     },
     {
       "label": "Murata 6981.T",
       "symbol": "6981.T",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 5476.0,
-      "ytd_pct": 66.7,
-      "return_5d_pct": 4.5,
-      "return_20d_pct": 1.4,
-      "return_60d_pct": -29.7
+      "latest_date": "2026-12-23",
+      "latest_close": 5311.0,
+      "ytd_pct": 61.7,
+      "return_5d_pct": 0.6,
+      "return_20d_pct": 14.6,
+      "return_60d_pct": -33.5
     },
     {
       "label": "NEE",
@@ -1066,12 +1066,12 @@
       "label": "Nan Ya PCB 8046.TW",
       "symbol": "8046.TW",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 494.0,
-      "ytd_pct": 108.9,
-      "return_5d_pct": 2.2,
-      "return_20d_pct": -33.0,
-      "return_60d_pct": -59.2
+      "latest_date": "2026-12-23",
+      "latest_close": 445.0,
+      "ytd_pct": 88.2,
+      "return_5d_pct": -11.5,
+      "return_20d_pct": -33.1,
+      "return_60d_pct": -64.1
     },
     {
       "label": "ON",
@@ -1099,12 +1099,12 @@
       "label": "Organo 6368.T",
       "symbol": "6368.T",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 1866.0,
-      "ytd_pct": -30.4,
-      "return_5d_pct": 4.6,
-      "return_20d_pct": 12.7,
-      "return_60d_pct": -25.7
+      "latest_date": "2026-12-23",
+      "latest_close": 1861.5,
+      "ytd_pct": -30.5,
+      "return_5d_pct": 2.4,
+      "return_20d_pct": 20.6,
+      "return_60d_pct": -26.0
     },
     {
       "label": "POWL",
@@ -1143,34 +1143,34 @@
       "label": "ROHM 6963.T",
       "symbol": "6963.T",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 3112.0,
-      "ytd_pct": 38.4,
-      "return_5d_pct": 6.7,
-      "return_20d_pct": 10.5,
-      "return_60d_pct": -34.0
+      "latest_date": "2026-12-23",
+      "latest_close": 3122.0,
+      "ytd_pct": 38.9,
+      "return_5d_pct": 4.9,
+      "return_20d_pct": 19.3,
+      "return_60d_pct": -34.5
     },
     {
       "label": "Rolls-Royce RR.L",
       "symbol": "RR.L",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 1467.7458,
-      "ytd_pct": 22.6,
-      "return_5d_pct": 4.1,
-      "return_20d_pct": 12.7,
-      "return_60d_pct": -0.9
+      "latest_date": "2026-12-23",
+      "latest_close": 1495.4,
+      "ytd_pct": 24.9,
+      "return_5d_pct": 7.7,
+      "return_20d_pct": 19.5,
+      "return_60d_pct": 2.3
     },
     {
       "label": "SK Hynix 000660.KS",
       "symbol": "000660.KS",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 1182000.0,
-      "ytd_pct": 78.4,
-      "return_5d_pct": 2.3,
-      "return_20d_pct": 4.0,
-      "return_60d_pct": -35.3
+      "latest_date": "2026-12-23",
+      "latest_close": 1177000.0,
+      "ytd_pct": 77.6,
+      "return_5d_pct": 0.1,
+      "return_20d_pct": 16.5,
+      "return_60d_pct": -32.1
     },
     {
       "label": "STM",
@@ -1198,56 +1198,56 @@
       "label": "SUMCO 3436.T",
       "symbol": "3436.T",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 2309.5,
-      "ytd_pct": 59.8,
-      "return_5d_pct": 9.4,
-      "return_20d_pct": 13.7,
-      "return_60d_pct": -25.9
+      "latest_date": "2026-12-23",
+      "latest_close": 2299.0,
+      "ytd_pct": 59.1,
+      "return_5d_pct": 4.7,
+      "return_20d_pct": 30.6,
+      "return_60d_pct": -26.2
     },
     {
       "label": "Samsung Electro-Mechanics 009150.KS",
       "symbol": "009150.KS",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 943000.0,
-      "ytd_pct": 249.3,
-      "return_5d_pct": 3.7,
-      "return_20d_pct": 9.9,
-      "return_60d_pct": -37.4
+      "latest_date": "2026-12-23",
+      "latest_close": 929000.0,
+      "ytd_pct": 244.1,
+      "return_5d_pct": -1.8,
+      "return_20d_pct": 23.0,
+      "return_60d_pct": -38.0
     },
     {
       "label": "Samsung Electronics 005930.KS",
       "symbol": "005930.KS",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 178900.0,
-      "ytd_pct": 42.1,
-      "return_5d_pct": 4.2,
-      "return_20d_pct": -5.5,
-      "return_60d_pct": -36.3
+      "latest_date": "2026-12-23",
+      "latest_close": 180800.0,
+      "ytd_pct": 43.6,
+      "return_5d_pct": 3.9,
+      "return_20d_pct": 5.9,
+      "return_60d_pct": -31.9
     },
     {
       "label": "Schneider SU.PA",
       "symbol": "SU.PA",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 230.3,
-      "ytd_pct": -1.3,
-      "return_5d_pct": 3.4,
-      "return_20d_pct": 1.9,
-      "return_60d_pct": -22.3
+      "latest_date": "2026-12-23",
+      "latest_close": 235.1,
+      "ytd_pct": 0.7,
+      "return_5d_pct": 6.3,
+      "return_20d_pct": 8.5,
+      "return_60d_pct": -19.5
     },
     {
       "label": "Shin-Etsu 4063.T",
       "symbol": "4063.T",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 5540.0,
-      "ytd_pct": 13.4,
-      "return_5d_pct": 2.9,
-      "return_20d_pct": 1.5,
-      "return_60d_pct": -5.8
+      "latest_date": "2026-12-23",
+      "latest_close": 5513.0,
+      "ytd_pct": 12.9,
+      "return_5d_pct": 3.0,
+      "return_20d_pct": 0.4,
+      "return_60d_pct": -6.1
     },
     {
       "label": "Shinko 6967.T",
@@ -1258,34 +1258,34 @@
       "label": "Siemens Energy ENR.DE",
       "symbol": "ENR.DE",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 132.9,
-      "ytd_pct": 8.7,
-      "return_5d_pct": 7.4,
-      "return_20d_pct": 12.7,
-      "return_60d_pct": -8.9
+      "latest_date": "2026-12-23",
+      "latest_close": 136.56,
+      "ytd_pct": 11.7,
+      "return_5d_pct": 10.3,
+      "return_20d_pct": 21.4,
+      "return_60d_pct": -4.2
     },
     {
       "label": "Sumitomo Electric 5802.T",
       "symbol": "5802.T",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 1541.5,
-      "ytd_pct": -6.3,
-      "return_5d_pct": 8.6,
-      "return_20d_pct": 17.7,
-      "return_60d_pct": -29.3
+      "latest_date": "2026-12-23",
+      "latest_close": 1545.5,
+      "ytd_pct": -6.0,
+      "return_5d_pct": 7.3,
+      "return_20d_pct": 25.3,
+      "return_60d_pct": -29.5
     },
     {
       "label": "TDK 6762.T",
       "symbol": "6762.T",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 2568.0,
-      "ytd_pct": 16.2,
-      "return_5d_pct": 4.2,
-      "return_20d_pct": 13.2,
-      "return_60d_pct": -12.3
+      "latest_date": "2026-12-23",
+      "latest_close": 2541.5,
+      "ytd_pct": 15.0,
+      "return_5d_pct": 1.0,
+      "return_20d_pct": 18.7,
+      "return_60d_pct": -13.9
     },
     {
       "label": "TEL",
@@ -1324,45 +1324,45 @@
       "label": "Taiyo Yuden 6976.T",
       "symbol": "6976.T",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 7653.0,
-      "ytd_pct": 111.7,
-      "return_5d_pct": 6.2,
-      "return_20d_pct": 11.3,
-      "return_60d_pct": -13.9
+      "latest_date": "2026-12-23",
+      "latest_close": 7499.0,
+      "ytd_pct": 107.4,
+      "return_5d_pct": 2.3,
+      "return_20d_pct": 27.7,
+      "return_60d_pct": -17.7
     },
     {
       "label": "Tokyo Electron 8035.T",
       "symbol": "8035.T",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 8270.0,
-      "ytd_pct": 13.9,
-      "return_5d_pct": 5.7,
-      "return_20d_pct": -7.6,
-      "return_60d_pct": -22.7
+      "latest_date": "2026-12-23",
+      "latest_close": 8061.0,
+      "ytd_pct": 11.0,
+      "return_5d_pct": -0.7,
+      "return_20d_pct": 3.0,
+      "return_60d_pct": -28.2
     },
     {
       "label": "Tokyo Ohka Kogyo 4186.T",
       "symbol": "4186.T",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 7371.0,
-      "ytd_pct": 23.2,
-      "return_5d_pct": 3.0,
-      "return_20d_pct": 6.7,
-      "return_60d_pct": -11.1
+      "latest_date": "2026-12-23",
+      "latest_close": 7324.0,
+      "ytd_pct": 22.4,
+      "return_5d_pct": 0.8,
+      "return_20d_pct": 17.0,
+      "return_60d_pct": -12.4
     },
     {
       "label": "Unimicron 3037.TW",
       "symbol": "3037.TW",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 586.0,
-      "ytd_pct": 168.1,
-      "return_5d_pct": 3.9,
-      "return_20d_pct": -4.4,
-      "return_60d_pct": -49.5
+      "latest_date": "2026-12-23",
+      "latest_close": 532.0,
+      "ytd_pct": 143.4,
+      "return_5d_pct": -10.9,
+      "return_20d_pct": -9.1,
+      "return_60d_pct": -55.1
     },
     {
       "label": "VRT",
@@ -1401,23 +1401,23 @@
       "label": "Veolia VIE.PA",
       "symbol": "VIE.PA",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 35.7,
-      "ytd_pct": 23.6,
-      "return_5d_pct": -1.9,
-      "return_20d_pct": 4.4,
-      "return_60d_pct": 15.4
+      "latest_date": "2026-12-23",
+      "latest_close": 35.96,
+      "ytd_pct": 24.5,
+      "return_5d_pct": -0.2,
+      "return_20d_pct": 4.3,
+      "return_60d_pct": 16.7
     },
     {
       "label": "Walsin 2492.TW",
       "symbol": "2492.TW",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 222.5,
-      "ytd_pct": 79.7,
-      "return_5d_pct": 4.7,
-      "return_20d_pct": 5.0,
-      "return_60d_pct": -27.3
+      "latest_date": "2026-12-23",
+      "latest_close": 205.5,
+      "ytd_pct": 65.9,
+      "return_5d_pct": -6.2,
+      "return_20d_pct": 7.6,
+      "return_60d_pct": -34.0
     },
     {
       "label": "Xylem XYL",
@@ -1434,23 +1434,23 @@
       "label": "Yageo 2327.TW",
       "symbol": "2327.TW",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 339.5,
-      "ytd_pct": 41.9,
-      "return_5d_pct": 2.9,
-      "return_20d_pct": -0.4,
-      "return_60d_pct": -40.8
+      "latest_date": "2026-12-23",
+      "latest_close": 319.0,
+      "ytd_pct": 33.3,
+      "return_5d_pct": -5.2,
+      "return_20d_pct": 3.2,
+      "return_60d_pct": -45.0
     },
     {
       "label": "Zhongji Innolight 300308.SZ",
       "symbol": "300308.SZ",
       "status": "ok",
-      "latest_date": "2026-12-22",
-      "latest_close": 401.43,
-      "ytd_pct": -35.4,
-      "return_5d_pct": -4.0,
-      "return_20d_pct": -3.7,
-      "return_60d_pct": -57.3
+      "latest_date": "2026-12-23",
+      "latest_close": 375.83,
+      "ytd_pct": -39.6,
+      "return_5d_pct": -15.5,
+      "return_20d_pct": -8.1,
+      "return_60d_pct": -59.4
     },
     {
       "label": "nVent NVT",
@@ -1466,6 +1466,19 @@
   ],
   "category_summaries": [
     {
+      "category": "Backup / On-site Power",
+      "tickers": 7,
+      "covered": 7,
+      "avg_ytd_pct": 13.9,
+      "avg_20d_pct": 33.2,
+      "positive_ytd_share": 0.43,
+      "top_20d": [
+        "Fluence FLNC",
+        "Bloom Energy BE",
+        "Mitsubishi Heavy 7011.T"
+      ]
+    },
+    {
       "category": "Networking / Interconnect",
       "tickers": 6,
       "covered": 6,
@@ -1479,24 +1492,11 @@
       ]
     },
     {
-      "category": "Backup / On-site Power",
-      "tickers": 7,
-      "covered": 7,
-      "avg_ytd_pct": 13.4,
-      "avg_20d_pct": 30.8,
-      "positive_ytd_share": 0.43,
-      "top_20d": [
-        "Fluence FLNC",
-        "Bloom Energy BE",
-        "Mitsubishi Heavy 7011.T"
-      ]
-    },
-    {
       "category": "Optical Modules / Photonics",
       "tickers": 8,
       "covered": 8,
-      "avg_ytd_pct": 19.5,
-      "avg_20d_pct": 28.2,
+      "avg_ytd_pct": 18.5,
+      "avg_20d_pct": 26.9,
       "positive_ytd_share": 0.62,
       "top_20d": [
         "COHR",
@@ -1548,20 +1548,46 @@
       "tickers": 7,
       "covered": 7,
       "avg_ytd_pct": 37.0,
-      "avg_20d_pct": 15.9,
+      "avg_20d_pct": 19.9,
       "positive_ytd_share": 1.0,
       "top_20d": [
+        "Fuji Electric 6504.T",
         "STM",
-        "VSH",
-        "Fuji Electric 6504.T"
+        "Infineon IFX.DE"
+      ]
+    },
+    {
+      "category": "Transformers / Switchgear",
+      "tickers": 10,
+      "covered": 10,
+      "avg_ytd_pct": 9.5,
+      "avg_20d_pct": 17.7,
+      "positive_ytd_share": 0.8,
+      "top_20d": [
+        "HD Hyundai Electric 267260.KS",
+        "Hyosung Heavy 298040.KS",
+        "Siemens Energy ENR.DE"
+      ]
+    },
+    {
+      "category": "Connectors / Cables",
+      "tickers": 5,
+      "covered": 5,
+      "avg_ytd_pct": 23.9,
+      "avg_20d_pct": 17.1,
+      "positive_ytd_share": 0.6,
+      "top_20d": [
+        "Furukawa Electric 5801.T",
+        "Sumitomo Electric 5802.T",
+        "APH"
       ]
     },
     {
       "category": "Liquid Cooling / Thermal",
       "tickers": 11,
       "covered": 10,
-      "avg_ytd_pct": 10.9,
-      "avg_20d_pct": 15.6,
+      "avg_ytd_pct": 10.8,
+      "avg_20d_pct": 16.7,
       "positive_ytd_share": 0.7,
       "top_20d": [
         "MOD",
@@ -1570,42 +1596,42 @@
       ]
     },
     {
-      "category": "Transformers / Switchgear",
-      "tickers": 10,
-      "covered": 10,
-      "avg_ytd_pct": 9.2,
-      "avg_20d_pct": 15.1,
-      "positive_ytd_share": 0.7,
+      "category": "MLCC / Passive Components",
+      "tickers": 7,
+      "covered": 7,
+      "avg_ytd_pct": 80.1,
+      "avg_20d_pct": 14.4,
+      "positive_ytd_share": 1.0,
       "top_20d": [
-        "HD Hyundai Electric 267260.KS",
-        "Hyosung Heavy 298040.KS",
-        "Hitachi 6501.T"
+        "Taiyo Yuden 6976.T",
+        "Samsung Electro-Mechanics 009150.KS",
+        "TDK 6762.T"
+      ]
+    },
+    {
+      "category": "Fab Materials / Inputs",
+      "tickers": 7,
+      "covered": 7,
+      "avg_ytd_pct": 15.9,
+      "avg_20d_pct": 13.3,
+      "positive_ytd_share": 0.86,
+      "top_20d": [
+        "SUMCO 3436.T",
+        "Lynas LYC.AX",
+        "Tokyo Ohka Kogyo 4186.T"
       ]
     },
     {
       "category": "Power / Grid",
       "tickers": 6,
       "covered": 6,
-      "avg_ytd_pct": 21.2,
-      "avg_20d_pct": 14.1,
+      "avg_ytd_pct": 20.9,
+      "avg_20d_pct": 12.5,
       "positive_ytd_share": 0.83,
       "top_20d": [
         "PWR",
         "GEV",
         "VRT"
-      ]
-    },
-    {
-      "category": "Connectors / Cables",
-      "tickers": 5,
-      "covered": 5,
-      "avg_ytd_pct": 25.0,
-      "avg_20d_pct": 12.7,
-      "positive_ytd_share": 0.6,
-      "top_20d": [
-        "Sumitomo Electric 5802.T",
-        "Furukawa Electric 5801.T",
-        "APH"
       ]
     },
     {
@@ -1622,50 +1648,24 @@
       ]
     },
     {
-      "category": "Fab Materials / Inputs",
-      "tickers": 7,
-      "covered": 7,
-      "avg_ytd_pct": 15.2,
-      "avg_20d_pct": 8.3,
-      "positive_ytd_share": 0.86,
-      "top_20d": [
-        "Lynas LYC.AX",
-        "SUMCO 3436.T",
-        "Freeport-McMoRan FCX"
-      ]
-    },
-    {
       "category": "Memory / Packaging",
       "tickers": 9,
       "covered": 9,
-      "avg_ytd_pct": 40.3,
-      "avg_20d_pct": 6.9,
+      "avg_ytd_pct": 40.1,
+      "avg_20d_pct": 12.0,
       "positive_ytd_share": 1.0,
       "top_20d": [
         "MU",
-        "TSM",
-        "ASML"
-      ]
-    },
-    {
-      "category": "MLCC / Passive Components",
-      "tickers": 7,
-      "covered": 7,
-      "avg_ytd_pct": 85.8,
-      "avg_20d_pct": 6.5,
-      "positive_ytd_share": 1.0,
-      "top_20d": [
-        "TDK 6762.T",
-        "Taiyo Yuden 6976.T",
-        "Samsung Electro-Mechanics 009150.KS"
+        "SK Hynix 000660.KS",
+        "Hanmi Semi 042700.KS"
       ]
     },
     {
       "category": "Water / Fab Utilities",
       "tickers": 5,
       "covered": 5,
-      "avg_ytd_pct": -5.5,
-      "avg_20d_pct": 6.1,
+      "avg_ytd_pct": -5.4,
+      "avg_20d_pct": 8.4,
       "positive_ytd_share": 0.4,
       "top_20d": [
         "Organo 6368.T",
@@ -1677,13 +1677,13 @@
       "category": "Advanced Substrates",
       "tickers": 12,
       "covered": 11,
-      "avg_ytd_pct": 84.7,
-      "avg_20d_pct": 3.8,
+      "avg_ytd_pct": 79.4,
+      "avg_20d_pct": 7.3,
       "positive_ytd_share": 0.82,
       "top_20d": [
         "ASE Technology ASX",
-        "TSM",
-        "Kulicke & Soffa KLIC"
+        "Samsung Electro-Mechanics 009150.KS",
+        "Ibiden 4062.T"
       ]
     }
   ],
@@ -1695,10 +1695,10 @@
       "url": "https://news.google.com/rss/search?q=AI+data+center+power+grid+interconnection+transformers+switchgear+latest+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "items": [
         {
-          "title": "What's next for the Energy Infrastructure Behind AI - Hitachi Global",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaEZKY0FzQzU3aWE4T2xUV0RUX2U0OWg1RWRzU09lVzItbnhIWWlDTExzNmcyOFNKVk8xNlFIVHZnUlM0ck5mNnBUTmJmdHBxN2dqRC1HZDVmYXptX0JYV2o4RWZVYUl6cmJyd2FzUnhuS2paY3BSUHBnUlZxM1lrbHRWb0V0Unp6bktpeDdpUE5UcWk5b2Rza2xSbWY?oc=5",
-          "source": "Hitachi Global",
-          "published_at": "2026-12-16T01:13:58+00:00"
+          "title": "What’s Driving This Microgrid Provider’s High Demand? - Microgrid Knowledge",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNlhIU0JiSFcxZ1JFWTdZM0JaZDJ2S0swa2NET2FOa1JTcG5fd1dqWndQd0xIaFE1MEZyaDBSRDM3TVpUVHk4QUY4SDhHMHF2ZG5pS0ZkQ0FtRTkzTFZrczhCTjlxbFBiUHBYX2NoU3VJdjh0OFFlcmw0NnpGSEZDalBlVS1RNEx3ZXBoMGxXX2hZTDdOTFJ3SWNqeGFxWE54NWtDQWRuN2FsY3BLMzlkUnpZY3FaRTA5aVNROWRRbkRmZw?oc=5",
+          "source": "Microgrid Knowledge",
+          "published_at": "2026-12-22T16:21:29+00:00"
         },
         {
           "title": "Frankenstein Needed Power to Bring His Creature to Life: Smart Investors Know AI Companies Are the Same - Kiplinger",
@@ -1707,16 +1707,16 @@
           "published_at": "2026-12-21T11:00:00+00:00"
         },
         {
-          "title": "Dell Up 181%, Bloom 143%: Data Center Power Gap - shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYm0wbWhEZkRPUzJUNWxLSldBY0FwSkRIQWFReUw4ZUhfVFFSUlBRNmhrMlZsT3A3MDFhMFBoYWU2aTJSMzc3V21CRlNMQzBJV1dNY1A1TU1raWs1R0s0bGtLeng0c296amw5ZHpqeEpPX1RLOVN0Y1ItRjJzLXl0UzJTTHVBVThHbFkxS0xSbw?oc=5",
-          "source": "shattered.io",
-          "published_at": "2026-12-21T16:03:24+00:00"
-        },
-        {
           "title": "What It Costs To Build A Data Center - WorldAtlas",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPejZWenlqbENrRURvc19yUUR2bWFkVmpkZm5kbVdEWkgyZHZ3SGZuckJJbzMtUnpVVnFQMEJ1VktabzdjNmZaTEVJbi01VjRyTVVNcTF2bk1NT3NOSGd0ZlB0RXg3MDI5UF9UbDRHRC1TMTJqdWRBTWgzdGEyNEdqZw?oc=5",
           "source": "WorldAtlas",
           "published_at": "2026-12-17T13:30:00+00:00"
+        },
+        {
+          "title": "Dell Up 181%, Bloom 143%: Data Center Power Gap - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYm0wbWhEZkRPUzJUNWxLSldBY0FwSkRIQWFReUw4ZUhfVFFSUlBRNmhrMlZsT3A3MDFhMFBoYWU2aTJSMzc3V21CRlNMQzBJV1dNY1A1TU1raWs1R0s0bGtLeng0c296amw5ZHpqeEpPX1RLOVN0Y1ItRjJzLXl0UzJTTHVBVThHbFkxS0xSbw?oc=5",
+          "source": "shattered.io",
+          "published_at": "2026-12-21T16:03:24+00:00"
         }
       ]
     },
@@ -1739,10 +1739,10 @@
           "published_at": "2026-12-21T17:34:38+00:00"
         },
         {
-          "title": "Intel Reportedly Partners with Toray to Overcome Packaging Bottlenecks; Equipment Market Expected to Grow by Over 250% in Three Years - Moomoo",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYlJxck1Gb2lvVGxxMURZUTFieWNxZW4tSHlUVnFrdFBpSmtHU3MwLTNrUjU1YXE3OW5LTnpVWEFhRGluMXh3RjhkNXpTZnRjZ1B3Rm1zT2NKbmo3ZVZTTkxDNXhXd0FTcTdDcGh4RHhGeWZUT2NTMjhpWlJpd2MwN3FSWVZVd3JSMWwxVHJqLWRmM2Rrd3A0YWNpVGk2WjExMHpyZ2ZtWnNWWmpPS0JRcUVNdk9QWDJwQ1RVOGxTYzZOUQ?oc=5",
-          "source": "Moomoo",
-          "published_at": "2026-12-15T18:13:14+00:00"
+          "title": "[News] Samsung, Broadcom Reportedly Advance Panel-Level Packaging for AI XPUs with 12 HBM Stacks - TrendForce",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUTQ2cTgtZS1KTXJMbHpUQnJ0R0RLcndaRWFuZTR2dDVmak13UlczcVFmT0FkT183UF85NFBOLTI5aXFxSGpBVE9NelhWNXBVVDVRT3pfYjRnaUUwazBIaF9DRjhzTHR1MGQ1YnNEMXNrQXcza3Q2UXk5SGJHc3diVWhacnkweF9UVlZZc3NobklrUERiRW5UMG03T2pDT1REam03aE1fS1F6R2JJWFdxbzctWW5sVm04SktOYmdEZ1g2QVQ5UUlXWTR1SmhBQTFLWW13?oc=5",
+          "source": "TrendForce",
+          "published_at": "2026-12-23T10:34:02+00:00"
         },
         {
           "title": "From Transistor Scaling to System-Level Reinvention: IEDM 2026 Insights and the Future of the Semiconductor Industry - semivision",
@@ -1759,16 +1759,10 @@
       "url": "https://news.google.com/rss/search?q=AI+data+center+networking+800G+optics+latest+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "items": [
         {
-          "title": "GeNopsys Technologies Announces Commercial Delivery of the World's First 800G Dynamic Optical Switching System for AI Networking - Webull",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hY2VpWC1INURXWU5nWDNUbjEzWWthYlYyb3F2bWtScXBnVDZteEw5SkpDcm11ckhHZmRJa2F0YjFtMC1ieXBqX2dtTm9nWkF4UzhjRkRkekk?oc=5",
-          "source": "Webull",
-          "published_at": "2026-12-16T08:00:00+00:00"
-        },
-        {
-          "title": "Credo Technology Group Holding Ltd - Investor Relations - Credo Technology Group Holding Ltd - Investor Relations",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAycWpxcmFHWVNOeS1scHI3Vkhidjhyb2NWZmt4NlhYWlJxNE9fSXZZbXczMTBHRGtKcEhOTTBpakxVNEZCSkpUaUU2X0d4b1kwMm80MmJwcElwQnl2MTR1Y18tdw?oc=5",
-          "source": "Credo Technology Group Holding Ltd - Investor Relations",
-          "published_at": "2026-12-18T08:00:00+00:00"
+          "title": "GeNopsys Technologies Announces Commercial Delivery of the World's First 800G Dynamic Optical Switching System for AI Networking - Japan Wire by Kyodo News",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSSkhtalg2UjhTZ3J6TmpiTFJCUWxrd21VUEpiVGd6eHBzbHE4bUxFVENqRGFpdVJKSW1TTDBMVHkzTFpZbHI4aGNibUFjbmVHVFNYeFpCVUhYQQ?oc=5",
+          "source": "Japan Wire by Kyodo News",
+          "published_at": "2026-12-17T06:33:00+00:00"
         },
         {
           "title": "HPE vs. CSCO: Which AI Networking Stock Has an Edge Right Now? - TradingView",
@@ -1781,6 +1775,12 @@
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNczBCanU5WnZrekVCcVRjZHZKNDJXZV95ektHWXdzTkg1UlEzNFd3TTZyMDFucG1STjBjWnZyUGtsSi1MUkh4WUhwV1o3bFctVzl6TzV5aWdFbXVUQXhGSFQ3cGM0czZNN1hRc3BJamlXQV9RX0pBR0pnSE8tSWg4cEJTWl9YazJHV0J6bXRfckc5NEZaS1JxQWF3NzE?oc=5",
           "source": "24/7 Wall St.",
           "published_at": "2026-12-17T04:10:00+00:00"
+        },
+        {
+          "title": "Data Center Networking Market Report 2025-2031, by Offering, Geo, Tech - MarketsandMarkets",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWWR4d21VZlNQVUszeHEyOVlaZ2hkd1pkN25TSElFT0d3cnZqR2VEbld4eDR3TmdjaTBrc2poNk1GNXdIdm80ZEU5M1p1SUZabWdkdXRkZ1R4cm9vTUpSRDNxakFXNTJaLVV3dWR5SkN0VlVmN05JZFBITHNfN1RJWjBVZGFENjl0WGxncmE0ZC1ZZw?oc=5",
+          "source": "MarketsandMarkets",
+          "published_at": "2026-12-18T08:00:00+00:00"
         }
       ]
     },
@@ -1797,10 +1797,10 @@
           "published_at": "2026-12-17T14:17:10+00:00"
         },
         {
-          "title": "AI’s next hardware race is in the mechanical room - Data Center Dynamics",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcG1zM01icEFNRHNHME9ibzlDVFVkZzh6RHJXcnZ5eVFqVUtqWXg3RXNlNTRpbnpLRExwb1ZyLWtCV3B5ZjI2RTg0N2ZHb2VYR2NwdVo1c2p4RFpoWjVZbVVKdGZnVG5VWUdBcmxTWTNXV2FjOFJqVFNmc0YzYzUxWFhEd2RiOThPQmNpU2cwR1p5S29XUFVzbGhPYmQ?oc=5",
-          "source": "Data Center Dynamics",
-          "published_at": "2026-12-22T11:19:47+00:00"
+          "title": "The State of Liquid Cooling in AI Data Centers 2026: Why the Answer Is Hybrid, Not All-In - Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00YlpycUM1amFUZDU5OHNVak9mLVBTb0xabTVpNDB1dkZNUE50MjFJT3N6U2xXSW9Ra014YlZORnVYcDQ2ODBMRW43cHFYUWhhRjh1TERyU1JyUkh5Nk4yWk1vQUltM2cyWlhWR1VZQ1M?oc=5",
+          "source": "Unite.AI",
+          "published_at": "2026-12-23T11:29:53+00:00"
         },
         {
           "title": "Why warmer water could improve cooling efficiency in AI data centers - TechRadar",
@@ -1809,10 +1809,10 @@
           "published_at": "2026-12-18T11:09:57+00:00"
         },
         {
-          "title": "Colovore Secures Up to $600M Preferred Equity for AI Data Centers - Unite.AI",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQjVEalR3MzN0b2ZqelhXYnRTNVJ6akRJbE5hOFhkc3FYUXhyU1FfYTg5MzBNTlp4TTMzUWFuUEZYRUpqS0ZMa2ExZjZscTBVaXRyUmI5elN0cDVNV0lrY0dnSFZTUHYzQU1aWUtUSERfaklJWjl3Ymw4NXQ3clp6d1FmQVRONnpLb0JoeGhUZw?oc=5",
-          "source": "Unite.AI",
-          "published_at": "2026-12-18T00:36:01+00:00"
+          "title": "AI’s next hardware race is in the mechanical room - Data Center Dynamics",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcG1zM01icEFNRHNHME9ibzlDVFVkZzh6RHJXcnZ5eVFqVUtqWXg3RXNlNTRpbnpLRExwb1ZyLWtCV3B5ZjI2RTg0N2ZHb2VYR2NwdVo1c2p4RFpoWjVZbVVKdGZnVG5VWUdBcmxTWTNXV2FjOFJqVFNmc0YzYzUxWFhEd2RiOThPQmNpU2cwR1p5S29XUFVzbGhPYmQ?oc=5",
+          "source": "Data Center Dynamics",
+          "published_at": "2026-12-22T11:19:47+00:00"
         }
       ]
     },
@@ -1829,22 +1829,22 @@
           "published_at": "2026-12-22T10:00:00+00:00"
         },
         {
-          "title": "Bill Ackman AI Data Centers: 4 Hyperscalers Favored - shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdFpFQW1qTXJ1Z0l4TUN6UTIyQzFPOWlsazVSQjE0RGJuTENPRmFhVzByVGthNTB0UEgwSmhoU19LOEh0cjgyWWFPNlVWa0RjR0RsbWx3VE5ISVhhanZtdHFCY0xYYzA4S1JnMF9WWTh4ZUVyZE0xVjhuNDI1b0ZqSlRFelJEaGJDUzFLMTNPQXBvRk1VTld3dDlMRzNCZw?oc=5",
+          "title": "When Will AI Data Center Investment Pay Off? - The Acquirer's Multiple",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM1FxYjF5ckNoX1BiclNiLW5qaFlzM21McmpwZzRGM1RpbXFKNW9QSHF4cTFZYXNTNFV3NlRSWk9LR1hrQ1lUMXU3ZlgzM280Y2kzcUZMa2JObGxTMFl6UkpMVkM2bjhCU01lLWtNejhyRzQ5YUhoMUREZmxqSDJmQjlnM1l6MFloVWc?oc=5",
+          "source": "The Acquirer's Multiple",
+          "published_at": "2026-12-22T22:53:05+00:00"
+        },
+        {
+          "title": "Big Tech AI Spending: $3.5T Gartner Risk [2026] - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaVljQXVlWGN3Nks0WmIyYVlLWlJ4dEJHaW5oeEtWQ0RlRWxWRmhQOXUwZWM0ZXh1aVMybWE4cGlmZUtIcmQxYUllUkh5eEoyOU5NZXQ1VHpDT3ItRXZZSnI2OWhjMlgzTjRhemNWQ1c5VXJNSWdDR19ySGJsODlpeDV5Q1gybW9KdWc?oc=5",
           "source": "shattered.io",
-          "published_at": "2026-12-19T08:29:07+00:00"
+          "published_at": "2026-12-19T16:59:07+00:00"
         },
         {
-          "title": "AI Fear Peaks as CAPEX Continues to Surge - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44YnA3aVBQaVh4dHdvQ2JKUGN0dkRlRnVPclU0UVJtTzdDZkExN092enFtQVR3UmJqeWltRFRpa3hNaHl3d1hlLUdvTjNabUpLYjd1aUhNX091RGtQaElqRjNndnl5YWRNd1F5TjBrQ3B4RGg0WHc?oc=5",
-          "source": "Nasdaq",
-          "published_at": "2026-12-15T18:31:00+00:00"
-        },
-        {
-          "title": "Hot Stacks — AI infra in the age of Slopulism - 9fin",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTNXJ5TDRpQkVQNzB6Y25ZWDRQc1hUTVh2OHNJS1JaWmNuTmx5MUFRVEJEZWh2QWhWSzlybWlYa0ZkR19VM25DWi1GdHlWeW5BbEJoTHlFR1lVVHE1cVFXZjBNbzl0bHNnZ2Vv?oc=5",
-          "source": "9fin",
-          "published_at": "2026-12-17T16:39:31+00:00"
+          "title": "56% of Fund Managers Now Expect Big Tech to Cut AI Spending - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSnVwUnVkcldpaTBnQ1BuZ2kwSXc4d21zeTU0ZVFKQjFsY3RyNVZFb2h6aE9CcHJTeUxuSUNpbDhKREdvMGxoWkpJX2o3WExHb3JENkZST3h3NF93MjJLZjh0a0FKZjJjZDVpQVo3WEhCazZvZlVEYzZsQzE0UFFsSU9lUV9adDJkYUEzWW5yLWhGSnVtQ0xzMkdueER5cFhTa0c4SA?oc=5",
+          "source": "24/7 Wall St.",
+          "published_at": "2026-12-16T19:20:00+00:00"
         }
       ]
     }
